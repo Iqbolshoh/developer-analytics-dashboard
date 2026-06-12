@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodePulse - Dev Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <i class="fa-solid fa-bolt"></i> CodePulse
+  </div>
+
+  <div class="search">
+    <input type="text" placeholder="Enter GitHub username..." id="username">
+    <button onclick="loadData()"><i class="fa-solid fa-search"></i></button>
+  </div>
+</header>
+
+<section class="dashboard">
+
+  <div class="profile-card">
+    <img id="avatar" src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png">
+    <h2 id="name">Developer Name</h2>
+    <p id="bio">GitHub Developer</p>
+
+    <div class="stats">
+      <div><span id="repos">0</span><p>Repos</p></div>
+      <div><span id="followers">0</span><p>Followers</p></div>
+      <div><span id="following">0</span><p>Following</p></div>
+    </div>
+  </div>
+
+  <div class="chart-card">
+    <h3>📊 Activity Chart</h3>
+    <div class="bar-container">
+      <div class="bar" style="height:60%"></div>
+      <div class="bar" style="height:80%"></div>
+      <div class="bar" style="height:40%"></div>
+      <div class="bar" style="height:90%"></div>
+      <div class="bar" style="height:70%"></div>
+    </div>
+  </div>
+
+  <div class="info-card">
+    <h3>⚡ Developer Insights</h3>
+    <ul>
+      <li>🔥 Coding streak: 12 days</li>
+      <li>💻 Most used language: JavaScript</li>
+      <li>🚀 Active projects: 5</li>
+      <li>⭐ Total stars: 120</li>
+    </ul>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+
